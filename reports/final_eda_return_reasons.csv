@@ -1,0 +1,49 @@
+product_category,return_reason,return_count
+Beauty,Better Price Found,6268
+Beauty,Changed Mind,6175
+Beauty,Defective,6318
+Beauty,Quality Issue,6180
+Beauty,Size Mismatch,6196
+Beauty,Wrong Item,6352
+Books,Better Price Found,6291
+Books,Changed Mind,6365
+Books,Defective,6184
+Books,Quality Issue,6170
+Books,Size Mismatch,6302
+Books,Wrong Item,6131
+Clothing,Better Price Found,6214
+Clothing,Changed Mind,6380
+Clothing,Defective,6238
+Clothing,Quality Issue,6238
+Clothing,Size Mismatch,6240
+Clothing,Wrong Item,6347
+Electronics,Better Price Found,6446
+Electronics,Changed Mind,6234
+Electronics,Defective,6236
+Electronics,Quality Issue,6376
+Electronics,Size Mismatch,6286
+Electronics,Wrong Item,6276
+Furniture,Better Price Found,6314
+Furniture,Changed Mind,6313
+Furniture,Defective,6237
+Furniture,Quality Issue,6232
+Furniture,Size Mismatch,6292
+Furniture,Wrong Item,6294
+Groceries,Better Price Found,6299
+Groceries,Changed Mind,6179
+Groceries,Defective,6194
+Groceries,Quality Issue,6351
+Groceries,Size Mismatch,6374
+Groceries,Wrong Item,6326
+Home,Better Price Found,6110
+Home,Changed Mind,6268
+Home,Defective,6276
+Home,Quality Issue,6218
+Home,Size Mismatch,6301
+Home,Wrong Item,6180
+Sports,Better Price Found,6227
+Sports,Changed Mind,6271
+Sports,Defective,6243
+Sports,Quality Issue,6245
+Sports,Size Mismatch,6195
+Sports,Wrong Item,6167

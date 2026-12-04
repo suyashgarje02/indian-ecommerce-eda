@@ -1,0 +1,106 @@
+{
+  "rows_deduplicated": 2000000,
+  "return_flag_positive_rows": 300549,
+  "return_flag_positive_rate_pct": 15.02745,
+  "valid_discount_rows": 1809384,
+  "formula_based_item_value_inr": 9435680995.462418,
+  "estimated_gst_inr": 1167705522.7638814,
+  "estimated_tax_inclusive_value_inr": 10603386518.2263,
+  "flat_18pct_scenario_value_inr": 11134103574.645653,
+  "refund_amount_sum_inr": 1576739694.8125105,
+  "average_refund_per_return_flag_inr": 5246.1984395639665,
+  "yearly_return_flag": [
+    {
+      "year": "2022",
+      "transactions": 666100,
+      "returned": 100314,
+      "item_value": 3147686062.856526,
+      "return_rate_pct": 15.059900915778412,
+      "yoy_item_value_pct": NaN
+    },
+    {
+      "year": "2023",
+      "transactions": 666537,
+      "returned": 99870,
+      "item_value": 3139918896.5064325,
+      "return_rate_pct": 14.983414274076306,
+      "yoy_item_value_pct": -0.2467579737937653
+    },
+    {
+      "year": "2024",
+      "transactions": 667363,
+      "returned": 100365,
+      "item_value": 3148076036.099459,
+      "return_rate_pct": 15.039041720922498,
+      "yoy_item_value_pct": 0.25978822580743355
+    }
+  ],
+  "chi_square_tests": {
+    "Category": {
+      "chi2": 8.551901278756157,
+      "p_value": 0.2864473210422785,
+      "df": 7,
+      "cramers_v": 0.002067837188798499
+    },
+    "State": {
+      "chi2": 13.88106975730302,
+      "p_value": 0.30836738275268355,
+      "df": 12,
+      "cramers_v": 0.0026344894910876964
+    },
+    "Payment mode": {
+      "chi2": 4.847305132383588,
+      "p_value": 0.4347982544798107,
+      "df": 5,
+      "cramers_v": 0.001556808455203078
+    },
+    "Customer segment": {
+      "chi2": 1.528779105096228,
+      "p_value": 0.4656180796068332,
+      "df": 2,
+      "cramers_v": 0.0008742937450011374
+    },
+    "Season": {
+      "chi2": 0.18168430743034011,
+      "p_value": 0.6699297512959412,
+      "df": 1,
+      "cramers_v": 0.0003014003213587704
+    },
+    "Delivery type": {
+      "chi2": 0.22827799827849438,
+      "p_value": 0.6328036167943718,
+      "df": 1,
+      "cramers_v": 0.00033784463757657483
+    },
+    "Order status": {
+      "chi2": 0.655524991708035,
+      "p_value": 0.8836116227743693,
+      "df": 3,
+      "cramers_v": 0.0005725054548683511
+    }
+  },
+  "return_reason_by_category_test": {
+    "chi2": 31.31320006711649,
+    "p_value": 0.6467826587067282,
+    "df": 35,
+    "cramers_v": 0.004564792918575634
+  },
+  "tax_rate_mapping_inferred": {
+    "Books": 0.05,
+    "Clothing": 0.05,
+    "Groceries": 0.05,
+    "Home": 0.12,
+    "Beauty": 0.18,
+    "Electronics": 0.18,
+    "Furniture": 0.18,
+    "Sports": 0.18
+  },
+  "notes": [
+    "All currency is interpreted as INR based on project brief.",
+    "Return_flag-positive rate is provisional due 650,413 order_status / return_flag conflicts.",
+    "Analysis item value excludes invalid discount rows and uses formula-derived final price for valid discounts.",
+    "Tax rates are inferred from data patterns and require tax-owner validation.",
+    "No cost_of_goods and no promised delivery date exist in the provided schema.",
+    "Shipping values are unusable for positive-cost analysis."
+  ]
+}
